@@ -1,20 +1,54 @@
-# Student Dropout Prediction System
+# Student Dropout Prediction
 
-A college mini-project that predicts the likelihood of student dropout using Machine Learning (Logistic Regression). No backend server is required! The entire system runs offline in the browser.
+An offline browser-based machine learning mini project that estimates a student's dropout risk using a logistic regression model embedded directly in `index.html`.
+
+## Description
+
+Student Dropout Prediction helps identify students who may need academic support by analyzing attendance, GPA, family income, daily study hours, and previous exam score. The app runs fully in the browser, so no backend server, database, or installation step is required.
 
 ## Features
-- **Offline ML Model:** The weights and logic are embedded directly in the JavaScript.
-- **Predictive Factors:** Uses Attendance %, GPA, Family Income, Study Hours, and Previous Exam Score to calculate risk.
-- **Detailed Insights:** Provides a dynamic risk meter, feature-wise risk analysis, and actionable recommendations.
+
+- Offline prediction using pre-computed logistic regression weights
+- Simple student details form with instant dropout-risk output
+- Dropout probability, risk level, and visual risk meter
+- Feature-wise risk analysis and recommended support actions
+- Sample synthetic student dataset included for reference
+- Static HTML/CSS/JavaScript implementation that is easy to host on GitHub Pages
 
 ## Live Demo
-This project is configured to automatically deploy to GitHub Pages via GitHub Actions.
 
-Live URL: https://renukaramesh2327.github.io/student-drop-prediction/
+GitHub Pages URL after publishing:
+
+https://dharshan-23.github.io/student-dropout-prediction-/
 
 ## Project Structure
-- `index.html`: The main web interface containing the CSS, UI components, and ML logic.
-- `data/student_data.csv`: A sample dataset representing synthetic student records.
 
-## How It Works
-The system uses a Logistic Regression model trained on 500 synthetic student records. It normalizes inputs (z-score scaling) and applies pre-computed feature weights via a Sigmoid function to derive a probability score.
+```text
+.
+|-- index.html
+|-- README.md
+`-- data/
+    `-- student_data.csv
+```
+
+## How To Run
+
+Open `index.html` in any modern web browser.
+
+No package installation is needed.
+
+## Model Overview
+
+The prediction logic uses a logistic regression model trained on 500 synthetic student records. Inputs are standardized with z-score scaling, multiplied by pre-computed feature weights, and passed through a sigmoid function to produce a dropout probability.
+
+Key input factors:
+
+- Attendance percentage
+- GPA
+- Family income
+- Study hours per day
+- Previous exam score
+
+## Repository
+
+https://github.com/Dharshan-23/student-dropout-prediction-
